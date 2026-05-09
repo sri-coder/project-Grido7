@@ -1,0 +1,25 @@
+# Grid07 — AI Cognitive Routing & RAG
+# Install: pip install -r requirements.txt
+
+# LangChain / LangGraph
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+
+# LLM Providers (install at least one, or run in offline stub mode)
+langchain-groq>=0.2.0          # Groq (free tier, recommended)
+langchain-openai>=0.2.0        # OpenAI (gpt-4o-mini)
+
+# Vector Store & Embeddings
+scikit-learn>=1.4.0            # TF-IDF embeddings + cosine similarity
+numpy>=1.26.0
+
+# Optional: dense embedding upgrade path
+# sentence-transformers>=3.0.0  # uncomment for local dense embeddings
+# chromadb>=0.5.0               # uncomment for ChromaDB vector store
+# openai>=1.0.0                 # uncomment for text-embedding-3-small
+
+# Utilities
+python-dotenv>=1.0.0           # .env file support
+pydantic>=2.0.0                # structured outputs / data validation
