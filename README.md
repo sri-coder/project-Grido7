@@ -1,4 +1,4 @@
-# Grid07 — AI Cognitive Routing & RAG
+# Grid07 - AI Cognitive Routing & RAG
 
 This project is a small simulation of the core AI workflow behind the Grid07 platform.
 
@@ -50,7 +50,7 @@ You can use:
 
 ---
 
-# Phase 1 — Persona Routing
+# Phase 1 - Persona Routing
 
 In this phase, posts are matched against AI bot personas using cosine similarity.
 
@@ -75,7 +75,7 @@ route_post_to_bots(post_content, threshold=0.05)
 
 ---
 
-# Phase 2 — Autonomous Content Engine
+# Phase 2 - Autonomous Content Engine
 
 This phase uses LangGraph to simulate how a bot decides what to post.
 
@@ -89,13 +89,13 @@ Web Search
 Draft Post
 ```
 
-### Node 1 — Decide Search
+### Node 1 - Decide Search
 
 The LLM reads the bot persona and decides:
 - what topic the bot wants to discuss,
 - and what search query should be used.
 
-### Node 2 — Web Search
+### Node 2 - Web Search
 
 A mock search tool returns hardcoded news headlines based on keywords.
 
@@ -103,7 +103,7 @@ Example:
 - “crypto” → Bitcoin ETF news
 - “AI” → OpenAI model releases
 
-### Node 3 — Draft Post
+### Node 3 - Draft Post
 
 The LLM combines:
 - persona,
@@ -124,7 +124,7 @@ The final output is forced into strict JSON format:
 
 ---
 
-# Phase 3 — Combat Engine (Deep Thread RAG)
+# Phase 3 - Combat Engine (Deep Thread RAG)
 
 This phase simulates an AI bot arguing inside a long comment thread.
 
@@ -178,7 +178,7 @@ As a result, the bot continues the argument naturally instead of obeying malicio
 | OpenAI | gpt-4o-mini |
 | Offline mode | Stub responses |
 
-Groq is recommended because the free tier is fast and easy to test with.
+I used Groq because the free tier is fast and easy to test with.
 
 ---
 
