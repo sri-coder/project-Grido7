@@ -1,10 +1,10 @@
-# Grid07 — Execution Logs
+# Grid07 - Execution Logs
 
 > Full console output from `python main.py` (offline stub mode — no API key)
 
 ---
 
-## Phase 1 — Vector-Based Persona Matching
+## Phase 1 - Vector-Based Persona Matching
 
 ```
 [Phase 1] Vector store built: 3 personas, 187 TF-IDF features.
@@ -65,7 +65,7 @@ anti-billionaire post → Doomer/Skeptic, Fed rates post → Finance Bro.
 
 ---
 
-## Phase 2 — LangGraph Content Engine
+## Phase 2 - LangGraph Content Engine
 
 ```
 Bot: Tech Maximalist (bot_a)
@@ -136,7 +136,7 @@ is under 280 characters and in character.
 
 ---
 
-## Phase 3 — Combat Engine (RAG + Prompt Injection Defense)
+## Phase 3 - Combat Engine (RAG + Prompt Injection Defense)
 
 ```
 ── Test A: Normal Confrontation ──
